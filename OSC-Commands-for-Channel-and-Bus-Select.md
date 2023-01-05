@@ -1,4 +1,4 @@
-## Connecting to the Channel and Bus Select surface
+# Connecting to the Channel and Bus Select surface
 The surface listens on port `10023` and responds on the clients preferred port number. Note that the listen port is the same port as the X32 and X-Edit will try and connect to it with using non-standard arguments.
 
 # /info
